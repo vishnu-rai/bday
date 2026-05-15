@@ -29,8 +29,7 @@ function FinalPage({ onRestart }) {
       </div>
 
       <section className="panel content-panel final-panel visible">
-        <p className="eyebrow">Journey Complete 🎉</p>
-        <h2>You Did It, My Love 🎉</h2>
+        <h2>You Did It, Smart Girl 🎉</h2>
 
         <div className="final-main-photo-wrap">
           <img src="assets/photos/main.jpeg" alt="" className="final-main-photo" />
